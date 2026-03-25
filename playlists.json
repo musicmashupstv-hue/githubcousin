@@ -1,0 +1,1244 @@
+{
+  "playlists": [
+    {
+      "name": "IPTV-Org Main Index",
+      "url": "https://iptv-org.github.io/iptv/index.m3u"
+    },
+    {
+      "name": "IPTV-Org Sports",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u"
+    },
+    {
+      "name": "IPTV-Org USA",
+      "url": "https://iptv-org.github.io/iptv/countries/us.m3u"
+    },
+    {
+      "name": "APSATV SSUN GUSA",
+      "url": "https://www.apsattv.com/ssungusa.m3u"
+    },
+    {
+      "name": "APSATV Klowd",
+      "url": "https://www.apsattv.com/klowd.m3u"
+    },
+    {
+      "name": "IPTV-Org English",
+      "url": "https://iptv-org.github.io/iptv/languages/eng.m3u"
+    },
+    {
+      "name": "APSATV LG",
+      "url": "https://www.apsattv.com/lg.m3u"
+    },
+    {
+      "name": "APSATV Xumo",
+      "url": "https://www.apsattv.com/xumo.m3u"
+    },
+    {
+      "name": "APSATV FireTV",
+      "url": "https://www.apsattv.com/firetv.m3u"
+    },
+    {
+      "name": "APSATV Cineverse",
+      "url": "https://www.apsattv.com/cineverse.m3u"
+    },
+    {
+      "name": "PlutoTV All",
+      "url": "https://i.mjh.nz/PlutoTV/all.m3u8"
+    },
+    {
+      "name": "APSATV ROK",
+      "url": "https://www.apsattv.com/rok.m3u"
+    },
+    {
+      "name": "FreeTV Canada",
+      "url": "https://freetv.fun/test_channels_canada_new.m3u"
+    },
+    {
+      "name": "FreeTV United States",
+      "url": "https://freetv.fun/test_channels_united_states_new.m3u"
+    },
+    {
+      "name": "TVPass Playlist",
+      "url": "https://tvpass.org/playlist/m3u"
+    },
+    {
+      "name": "APSATV Tablo",
+      "url": "https://www.apsattv.com/tablo.m3u"
+    },
+    {
+      "name": "APSATV Xiaomi",
+      "url": "https://www.apsattv.com/xiaomi.m3u"
+    },
+    {
+      "name": "APSATV LocalNow",
+      "url": "https://www.apsattv.com/localnow.m3u"
+    },
+    {
+      "name": "APSATV Rakuten",
+      "url": "https://www.apsattv.com/rakuten.m3u"
+    },
+    {
+      "name": "APSATV Redbox",
+      "url": "https://www.apsattv.com/redbox.m3u"
+    },
+    {
+      "name": "APSATV Distro",
+      "url": "https://www.apsattv.com/distro.m3u"
+    },
+    {
+      "name": "Synnax Studio",
+      "url": "https://tv.synnaxstudio.com/"
+    },
+    {
+      "name": "Free-TV IPTV Master",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+    },
+    {
+      "name": "Free2ViewTV 2021 Master",
+      "url": "https://od.lk/s/MzJfMTY2NzU4NDVf/Free2ViewTV-2021-Master.m3u"
+    },
+    {
+      "name": "DaddyLive Kodi",
+      "url": "https://github.com/dtankdempse/daddylive-m3u/raw/refs/heads/main/kodi_playlist.m3u8"
+    },
+    {
+      "name": "DaddyLive VLC",
+      "url": "https://github.com/dtankdempse/daddylive-m3u/raw/refs/heads/main/vlc_playlist.m3u8"
+    },
+    {
+      "name": "DaddyLive Tivimate",
+      "url": "https://github.com/dtankdempse/daddylive-m3u/raw/refs/heads/main/tivimate_playlist.m3u8"
+    },
+    {
+      "name": "NoCable.cc (michellebrath)",
+      "url": "http://nocable.cc:8080/get.php?username=michellebrath@hotmail.com&password=dmNeFwzj6v&type=m3u_plus"
+    },
+    {
+      "name": "ZeusPlayer (Gee123)",
+      "url": "http://zeusplayer.org:8080/get.php?username=Gee123&password=Gee321&type=m3u"
+    },
+    {
+      "name": "Stirr All",
+      "url": "https://i.mjh.nz/Stirr/all.m3u8"
+    },
+    {
+      "name": "IPTV-Org Canada",
+      "url": "https://iptv-org.github.io/iptv/countries/ca.m3u"
+    },
+    {
+      "name": "smgrey USA TV",
+      "url": "https://github.com/smgrey/Countries/blob/master/04_Usa_TV.m3u"
+    },
+    {
+      "name": "smgrey USA TV Providers",
+      "url": "https://github.com/smgrey/Countries/blob/master/06_Usa_TV_Providers.m3u"
+    },
+    {
+      "name": "smgrey Canada",
+      "url": "https://github.com/smgrey/Countries/blob/master/07_Canada.m3u"
+    },
+    {
+      "name": "sectia22 USA",
+      "url": "https://github.com/sectia22/Countries/blob/master/US01_USA.m3u"
+    },
+    {
+      "name": "sectia22 USA Local",
+      "url": "https://github.com/sectia22/Countries/blob/master/US02_USA_Local.m3u"
+    },
+    {
+      "name": "tvpasshd",
+      "url": "https://raw.githubusercontent.com/phosani/tvpass/refs/heads/main/tvpasshd.m3u"
+    },
+    {
+      "name": "DaddyLive Kodi (nightah)",
+      "url": "https://github.com/nightah/daddylive/blob/main/daddylive-channels-kodi.m3u8"
+    },
+    {
+      "name": "DaddyLive Channels (nightah)",
+      "url": "https://github.com/nightah/daddylive/blob/main/daddylive-channels.m3u8"
+    },
+    {
+      "name": "YouTube to M3U",
+      "url": "https://raw.githubusercontent.com/benmoose39/YouTube_to_m3u/main/youtube.m3u"
+    },
+    {
+      "name": "Devsground International",
+      "url": "https://raw.githubusercontent.com/devsground/IPTV/master/all/international.m3u"
+    },
+    {
+      "name": "Devsground United States",
+      "url": "https://raw.githubusercontent.com/devsground/IPTV/master/country/T_Z/united_states.m3u"
+    },
+    {
+      "name": "NetPlus",
+      "url": "https://iptv-ch.github.io/netplus.m3u8"
+    },
+    {
+      "name": "CityCable",
+      "url": "https://iptv-ch.github.io/citycable.m3u"
+    },
+    {
+      "name": "TVOpenChen",
+      "url": "https://iptv-ch.github.io/tvopenchen.m3u"
+    },
+    {
+      "name": "Google DAI Event",
+      "url": "https://dai.google.com/linear/hls/event/HCkYA2wESb6G9YpN6SyD0A/master.m3u8"
+    },
+    {
+      "name": "MARIKO578 IPTV Playlist",
+      "url": "https://github.com/MARIKO578/IPTV/blob/master/playlist.m3u8"
+    },
+    {
+      "name": "jromero88 Full Index",
+      "url": "https://raw.githubusercontent.com/jromero88/iptv/master/index.full.m3u"
+    },
+    {
+      "name": "freearhey IPTV Master",
+      "url": "https://raw.githubusercontent.com/freearhey/iptv/master/index.m3u"
+    },
+    {
+      "name": "Gist - IPTV Big List",
+      "url": "https://gist.github.com/m4xk4driu/4371b11c99492572ab422557da0ffb19#file-iptv-big-list-m3u"
+    },
+    {
+      "name": "Gist - Free TV Streams",
+      "url": "https://gist.github.com/Ulixes86/0deb2c45e691662e35b1259988bc0975#file-free-tv-streams-m3u"
+    },
+    {
+      "name": "Gist - Playlist",
+      "url": "https://gist.github.com/aglobus/a21de5cd36294e4db057450b0e7988ff#file-playlist-m3u"
+    },
+    {
+      "name": "Gist - Streams",
+      "url": "https://gist.github.com/cmj/6e3c300f414768e0f611f1bbe2059a98#file-streams-m3u"
+    },
+    {
+      "name": "Swisscom IPTV Free CA",
+      "url": "https://iptv-ch.github.io/SwisscomIPTVfreeCA.m3u"
+    },
+    {
+      "name": "tvpassplaylist",
+      "url": "https://github.com/musicmashupstv-hue/tvpassplaylist/blob/main/tvpassplaylist.m3u8"
+    },
+    {
+      "name": "jromero88 VOD",
+      "url": "https://raw.githubusercontent.com/jromero88/iptv/master/VOD.m3u"
+    },
+    {
+      "name": "jromero88 TiviMate",
+      "url": "https://raw.githubusercontent.com/jromero88/iptv/master/TiviMate.m3u"
+    },
+    {
+      "name": "gogetta69 Public Files",
+      "url": "https://raw.githubusercontent.com/gogetta69/public-files/main/playlist.m3u8"
+    },
+    {
+      "name": "Azzam Playlist 2",
+      "url": "http://gg.gg/azzam_playlist2"
+    },
+    {
+      "name": "USA TV Baby Beamup",
+      "url": "https://848b3516657c-usatv.baby-beamup.club/manifest.json"
+    },
+    {
+      "name": "AIO Streams Stremio",
+      "url": "https://aiostreams.elfhosted.com/stremio/manifest.json"
+    },
+    {
+      "name": "Azzam Playlist 3",
+      "url": "http://gg.gg/azzam_playlist3"
+    },
+    {
+      "name": "MusicMashupTV Newer Playlist",
+      "url": "https://raw.githubusercontent.com/musicmashupstv-hue/newerplaylist.m3u8/refs/heads/main/m3u"
+    },
+    {
+      "name": "MusicMashupTV Exclusive New",
+      "url": "https://raw.githubusercontent.com/musicmashupstv-hue/exsclusivenew.m3u/refs/heads/main/index.html"
+    },
+    {
+      "name": "MusicMashupTV Multi-Source Exclusive",
+      "url": "https://raw.githubusercontent.com/musicmashupstv-hue/multisourceplaylist/refs/heads/main/exclusive.m3u"
+    },
+    {
+      "name": "yuanxin69 1.json",
+      "url": "https://raw.githubusercontent.com/yuanxin69/m3u/refs/heads/master/1.json"
+    },
+    {
+      "name": "yuanxin69 1.m3u",
+      "url": "https://github.com/yuanxin69/m3u/blob/master/1.m3u"
+    },
+    {
+      "name": "yuanxin69 124.m3u",
+      "url": "https://github.com/yuanxin69/m3u/blob/master/124.m3u"
+    },
+    {
+      "name": "yuanxin69 LeTV",
+      "url": "https://raw.githubusercontent.com/yuanxin69/m3u/refs/heads/master/LeTV.m3u"
+    },
+    {
+      "name": "Checkershome USALocalM3U 1",
+      "url": "https://raw.githubusercontent.com/Checkershome/USALocalM3U/refs/heads/main/1.M3U8"
+    },
+    {
+      "name": "Checkershome USALocalM3U moveonjoy",
+      "url": "https://raw.githubusercontent.com/Checkershome/USALocalM3U/refs/heads/main/moveonjoy.M3U8"
+    },
+    {
+      "name": "Checkershome USALocalM3U hilaytv",
+      "url": "https://raw.githubusercontent.com/Checkershome/USALocalM3U/refs/heads/main/hilaytv.M3U8"
+    },
+    {
+      "name": "Checkershome USALocalM3U DDLHDVLC",
+      "url": "https://raw.githubusercontent.com/Checkershome/USALocalM3U/refs/heads/main/DDLHDVLC.M3U8"
+    },
+    {
+      "name": "Checkershome USALocalM3U 2",
+      "url": "https://raw.githubusercontent.com/Checkershome/USALocalM3U/refs/heads/main/2.M3U8"
+    },
+    {
+      "name": "Boywonder009 Usa-m3u",
+      "url": "https://raw.githubusercontent.com/Boywonder009/Usa-m3u/refs/heads/main/my_list.iptvcat.com.m3u8"
+    },
+    {
+      "name": "TNT West",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8"
+    },
+    {
+      "name": "Redhb11 iptv usa",
+      "url": "https://raw.githubusercontent.com/Redhb11/Iptv-sports.m3u/refs/heads/main/iptv%20usa"
+    },
+    {
+      "name": "Redhb11 sports",
+      "url": "https://raw.githubusercontent.com/Redhb11/Iptv-sports.m3u/refs/heads/main/sports"
+    },
+    {
+      "name": "Redhb11 Uk",
+      "url": "https://raw.githubusercontent.com/Redhb11/Iptv-sports.m3u/refs/heads/main/Uk"
+    },
+    {
+      "name": "ar-rony IPTV",
+      "url": "https://raw.githubusercontent.com/ar-rony/smartiptv-playlist/refs/heads/master/IPTV.m3u"
+    },
+    {
+      "name": "ar-rony BEINSPORTS",
+      "url": "https://raw.githubusercontent.com/ar-rony/smartiptv-playlist/refs/heads/master/BEINSPORTS.m3u"
+    },
+    {
+      "name": "ar-rony BD IPTV",
+      "url": "https://raw.githubusercontent.com/ar-rony/smartiptv-playlist/refs/heads/master/BD%20IPTV.m3u"
+    },
+    {
+      "name": "ar-rony 4K",
+      "url": "https://raw.githubusercontent.com/ar-rony/smartiptv-playlist/refs/heads/master/4K.m3u"
+    },
+    {
+      "name": "ar-rony sports",
+      "url": "https://raw.githubusercontent.com/ar-rony/smartiptv-playlist/refs/heads/master/sports.m3u"
+    },
+    {
+      "name": "dcxmurph NZIPTV",
+      "url": "https://raw.githubusercontent.com/dcxmurph/NZIPTV/refs/heads/master/NZTV.m3u8"
+    },
+    {
+      "name": "Malder21 maldertves",
+      "url": "https://raw.githubusercontent.com/Malder21/maldertves.m3u/refs/heads/main/m3u8"
+    },
+    {
+      "name": "oliverwindas english-sports",
+      "url": "https://raw.githubusercontent.com/oliverwindas/english-sports/refs/heads/main/eng.m3u"
+    },
+    {
+      "name": "New Zealand/Australia Kodi TV",
+      "url": "https://i.mjh.nz/nzau/kodi-tv.m3u8"
+    },
+    {
+      "name": "CloudFront Live Stream",
+      "url": "https://d2e809bgs49c6y.cloudfront.net:443/live/d87c2b7b-9ecf-4e6e-b63b-b32772bd7851/live.isml/live-audio_track_0_0_und=64000-video_track=1200000.m3u8"
+    },
+    {
+      "name": "notanewbie ESPN3",
+      "url": "https://raw.githubusercontent.com/notanewbie/ESPN3-M3U/refs/heads/master/espn3.m3u"
+    },
+    {
+      "name": "Sash8585705 IPTV Dacha",
+      "url": "https://raw.githubusercontent.com/Sash8585705/IPTV-Dacha/refs/heads/main/playlist.m3u8"
+    },
+    {
+      "name": "NUNOMAI lista NUNO",
+      "url": "https://raw.githubusercontent.com/NUNOMAI/lista-m3u-/refs/heads/main/lista%20NUNO.m3u"
+    },
+    {
+      "name": "sportstvofc zee5",
+      "url": "https://raw.githubusercontent.com/sportstvofc/sportstv-channels/refs/heads/main/zee5.m3u"
+    },
+    {
+      "name": "sportstvofc DD FREE DISH",
+      "url": "https://raw.githubusercontent.com/sportstvofc/sportstv-channels/refs/heads/main/DD%20FREE%20DISH.m3u"
+    },
+    {
+      "name": "fahim18islam-afk iptv-channels-sports worknow",
+      "url": "https://raw.githubusercontent.com/fahim18islam-afk/iptv-channels-sports/refs/heads/main/worknow.m3u"
+    },
+    {
+      "name": "Samjo1985 sportsplalist",
+      "url": "https://raw.githubusercontent.com/Samjo1985/My-sportspro-playlist/refs/heads/main/sportsplalist.m3u"
+    },
+    {
+      "name": "donatoqm directv Cal5",
+      "url": "https://raw.githubusercontent.com/donatoqm/directv.m3u/refs/heads/main/Cal5"
+    },
+    {
+      "name": "BuddyChewChew buddylive v1",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/buddylive/refs/heads/main/buddylive_v1.m3u"
+    },
+    {
+      "name": "hutho CricHD NS PLAYER",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/CricHD_NS_PALYER.m3u"
+    },
+    {
+      "name": "hutho CricHD VLC",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/CricHD_VLC.m3u"
+    },
+    {
+      "name": "hutho Dishtv",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/Dishtv"
+    },
+    {
+      "name": "hutho Bd-tv-channel",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/Bd-tv-channel.m3u"
+    },
+    {
+      "name": "hutho t-sports",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/t-sports.m3u8"
+    },
+    {
+      "name": "ALBIN333LI BIENCHANNALS",
+      "url": "https://raw.githubusercontent.com/ALBIN333LI/sportschannals/refs/heads/master/BIENCHANNALS.m3u"
+    },
+    {
+      "name": "konanda-sg AriaPlus",
+      "url": "https://raw.githubusercontent.com/konanda-sg/DrewLive-2/refs/heads/main/AriaPlus.m3u8"
+    },
+    {
+      "name": "konanda-sg DaddyLive",
+      "url": "https://raw.githubusercontent.com/konanda-sg/DrewLive-2/refs/heads/main/DaddyLive.m3u8"
+    },
+    {
+      "name": "konanda-sg DaddyLiveEvents",
+      "url": "https://raw.githubusercontent.com/konanda-sg/DrewLive-2/refs/heads/main/DaddyLiveEvents.m3u8"
+    },
+    {
+      "name": "konanda-sg DaddyLiveRAW",
+      "url": "https://raw.githubusercontent.com/konanda-sg/DrewLive-2/refs/heads/main/DaddyLiveRAW.m3u8"
+    },
+    {
+      "name": "konanda-sg PPVLand",
+      "url": "https://raw.githubusercontent.com/konanda-sg/DrewLive-2/refs/heads/main/PPVLand.m3u8"
+    },
+    {
+      "name": "konanda-sg TVPass",
+      "url": "https://raw.githubusercontent.com/konanda-sg/DrewLive-2/refs/heads/main/TVPass.m3u"
+    },
+    {
+      "name": "konanda-sg TheTVApp",
+      "url": "https://raw.githubusercontent.com/konanda-sg/DrewLive-2/refs/heads/main/TheTVApp.m3u8"
+    },
+    {
+      "name": "abusaeeidx T-Sports Auto Update",
+      "url": "https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/combine_playlist.m3u"
+    },
+    {
+      "name": "3DFM07 MY PLAYLIST US CA IT",
+      "url": "https://raw.githubusercontent.com/3DFM07/MY-PLAYLIST-US-CA-IT---WED-MAR-18-2026/refs/heads/main/MY%20PLAYLIST%20US%2CCA%2CIT%20-%20WED%20MAR%2018%2C%202026.m3u"
+    },
+    {
+      "name": "Dailymotion Live",
+      "url": "http://stream-04.nyc.dailymotion.com/40/dm/3/x29e3wg/live-2.m3u8"
+    },
+    {
+      "name": "Repretel Canal 6",
+      "url": "http://dcfnah8d3r4n1.cloudfront.net/cr_repretel_canal6_ird/smil:repretel.smil/playlist.m3u8"
+    },
+    {
+      "name": "Repretel Canal 4",
+      "url": "http://dph9x8j0cwmg3.cloudfront.net/cr_repretel_canal4_ip/smil:v2.smil/media_b1098304_14686.ts"
+    },
+    {
+      "name": "Devsground BDIX IPTV Lite",
+      "url": "https://raw.githubusercontent.com/devsground/IPTV/refs/heads/master/channels_V2/bdix/iptvlite.m3u"
+    },
+    {
+      "name": "Devsground BDIX Disabled",
+      "url": "https://raw.githubusercontent.com/devsground/IPTV/refs/heads/master/channels_V2/bdix/disabled.m3u"
+    },
+    {
+      "name": "Devsground BDIX BDTV",
+      "url": "https://raw.githubusercontent.com/devsground/IPTV/refs/heads/master/channels_V2/bdix/bdix_bdtv.m3u"
+    },
+    {
+      "name": "sm-monirulislam Combined Live TV",
+      "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/refs/heads/main/Combined_Live_TV.m3u"
+    },
+    {
+      "name": "sm-monirulislam Sports",
+      "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/refs/heads/main/Sports.m3u"
+    },
+    {
+      "name": "sm-monirulislam RoarZone",
+      "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/refs/heads/main/RoarZone.m3u"
+    },
+    {
+      "name": "sm-monirulislam SM All TV",
+      "url": "https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/refs/heads/main/SM%20All%20TV.m3u"
+    },
+    {
+      "name": "kirubanandem iptv playlist",
+      "url": "https://raw.githubusercontent.com/kirubanandem/iptv_playlist/refs/heads/main/m3u%20playlist.m3u"
+    },
+    {
+      "name": "abusaeeidx CricHd Auto Update ALL",
+      "url": "https://raw.githubusercontent.com/abusaeeidx/CricHd-playlists-Auto-Update-permanent/refs/heads/main/ALL.m3u"
+    },
+    {
+      "name": "hutho zap4k",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/zap4k.m3u"
+    },
+    {
+      "name": "hutho tsports",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/tsports.m3u8"
+    },
+    {
+      "name": "hutho Starsports1",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/Starsports1.m3u8"
+    },
+    {
+      "name": "hutho Live",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/Live"
+    },
+    {
+      "name": "hutho Live 2",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/Live%202"
+    },
+    {
+      "name": "hutho Livetv2",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/Livetv2"
+    },
+    {
+      "name": "hutho playlist",
+      "url": "https://raw.githubusercontent.com/hutho/IPTV-Playlists/refs/heads/main/playlist.m3u"
+    },
+    {
+      "name": "donatoqm directvsports Cal7",
+      "url": "https://raw.githubusercontent.com/donatoqm/directvsports.m3u/refs/heads/main/Cal7"
+    },
+    {
+      "name": "1Gryfox USA Repository",
+      "url": "https://raw.githubusercontent.com/1Gryfox/USA-Repository/refs/heads/master/iptv%20test.txt"
+    },
+    {
+      "name": "Checkershome USALocalM3U cord",
+      "url": "https://raw.githubusercontent.com/Checkershome/USALocalM3U/refs/heads/main/cord.M3U8"
+    },
+    {
+      "name": "NFL Network",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/NFLNetworkUS/playlist.m3u8"
+    },
+    {
+      "name": "UFC Network",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/UFCNetworkLA/playlist.m3u8"
+    },
+    {
+      "name": "TDN",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/TDNMXLA/playlist.m3u8"
+    },
+    {
+      "name": "TDN Univision",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/UnivisionTDNLA/playlist.m3u8"
+    },
+    {
+      "name": "ESPN",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/ESPNLA/playlist.m3u8"
+    },
+    {
+      "name": "ESPN 2",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/ESPN2LASD/playlist.m3u8"
+    },
+    {
+      "name": "ESPN 3",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/ESPN3LASD/playlist.m3u8"
+    },
+    {
+      "name": "Fox Sports",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/FoxSportsLA/playlist.m3u8"
+    },
+    {
+      "name": "Fox Sports 2",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/FoxSports2SD/playlist.m3u8"
+    },
+    {
+      "name": "Fox Sports 3",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/FoxSports3SD/playlist.m3u8"
+    },
+    {
+      "name": "BeinSports",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/BeinSportsLA/playlist.m3u8"
+    },
+    {
+      "name": "NBA TV T-K",
+      "url": "http://31.220.41.102/LiveEdgeTesting/NBATVUS/playlist.m3u8"
+    },
+    {
+      "name": "NFL NETWORK T-K",
+      "url": "http://31.220.41.107/LiveEdgeTesting/NFLNetworkUS/playlist.m3u8"
+    },
+    {
+      "name": "NHL NETWORK T-K",
+      "url": "http://31.220.40.105/LiveEdgeTesting/NHLNetworkHD/playlist.m3u8"
+    },
+    {
+      "name": "ESPN T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/ESPNLA/playlist.m3u8"
+    },
+    {
+      "name": "ESPN 2 T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/ESPN2LASD/playlist.m3u8"
+    },
+    {
+      "name": "ESPN 3 T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/ESPN3LASD/playlist.m3u8"
+    },
+    {
+      "name": "FOXSPORT T-K",
+      "url": "http://201.161.59.6/foxsports.isml/QualityLevels(1703000)/manifest(format=m3u8-aapl).m3u8"
+    },
+    {
+      "name": "Fox Sports SUR T-K",
+      "url": "http://live.mvdigital.net:1935/live7/livestream1.sdp/playlist.m3u8"
+    },
+    {
+      "name": "FOXSPORT 2 T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/FoxSports2SD/playlist.m3u8"
+    },
+    {
+      "name": "FOXSPORT 3 T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/_definst_/FoxSports3SD/playlist.m3u8"
+    },
+    {
+      "name": "Planeta Futbol T-K",
+      "url": "http://31.220.40.121/LiveEdgeTesting/PlanetaFutbolLA/playlist.m3u8"
+    },
+    {
+      "name": "UNIVISION TDN T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/UnivisionTDNLA/chunklist_w1325476343.m3u8"
+    },
+    {
+      "name": "TDN T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/_definst_/TDNMXLA/playlist.m3u8"
+    },
+    {
+      "name": "UFC 1 T-K",
+      "url": "http://66.90.93.26:1935/live/canal086.stream/chunklist_w600485621.m3u8"
+    },
+    {
+      "name": "UFC LATINO T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/_definst_/UFCNetworkLA/playlist.m3u8"
+    },
+    {
+      "name": "TYC SPORT T-K",
+      "url": "http://201.161.59.4/tycdeportes.isml/QualityLevels(1328000)/manifest(format=m3u8-aapl).m3u8"
+    },
+    {
+      "name": "FORMULA 1 LATINO T-K",
+      "url": "http://31.220.41.111:1935/LiveEdgeTesting/_definst_/F1LA/chunklist_w1084274531.m3u8"
+    },
+    {
+      "name": "GOLF CHANNEL T-K",
+      "url": "http://31.220.41.111:1935/LiveEdgeTesting/_definst_/GolfChannelLA/chunklist_w818200762.m3u8"
+    },
+    {
+      "name": "BEIN SPORT T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/BeinSportsLA/playlist.m3u8"
+    },
+    {
+      "name": "RCN NOVELAS T-K",
+      "url": "http://31.220.41.102/LiveEdgeTesting/RCNnovelasLA/playlist.m3u8"
+    },
+    {
+      "name": "CARACOL INTERNACIONAL T-K",
+      "url": "http://31.220.41.107/LiveEdgeTesting/CaracolIntSD/playlist.m3u8"
+    },
+    {
+      "name": "CANAL CAPITAL T-K",
+      "url": "http://localhost:8899/live.m3u?tmp=0&portal=1&channel=ffrt2+http%3A%2F%2Fcdns840stu1010.multistream.net%2Fcanalcapitallive%2Famlst%3Alive%2Fmaster.m3u8"
+    },
+    {
+      "name": "UNIVISION T-K",
+      "url": "http://31.220.41.107/LiveEdgeTesting/UnivisionEastUS/playlist.m3u8"
+    },
+    {
+      "name": "NBC UNIVERSO T-K",
+      "url": "http://31.220.40.116/LiveEdgeTesting/NBCUniversoUS/playlist.m3u8"
+    },
+    {
+      "name": "TEVEO MIAMI",
+      "url": "http://iphone-streaming.ustream.tv:80/uhls/14034121/streams/live/iphone/playlist.m3u8"
+    },
+    {
+      "name": "TELETICA HD T-K",
+      "url": "http://31.220.40.117/LiveEdgeTesting/TeleticaLA/playlist.m3u8"
+    },
+    {
+      "name": "MULTIMEDIOS PLUS",
+      "url": "http://31.220.40.100/LiveEdgeTesting/MultimediosLA/playlist.m3u8"
+    },
+    {
+      "name": "Natgeo T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/762.m3u8"
+    },
+    {
+      "name": "Natgeo Wild T-K",
+      "url": "http://31.220.40.105/LiveEdgeTesting/NatGeoWildLAHD/playlist.m3u8"
+    },
+    {
+      "name": "Animal Planet T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/AnimalPlanetLASD/playlist.m3u8"
+    },
+    {
+      "name": "History T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/HistoryLA/playlist.m3u8"
+    },
+    {
+      "name": "H2 T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/H2LASD/playlist.m3u8"
+    },
+    {
+      "name": "Discovery T-K",
+      "url": "http://31.220.40.105/LiveEdgeTesting/DiscoveryChLA/playlist.m3u8"
+    },
+    {
+      "name": "Discovery Theather T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/DiscoveryenEspanolHD/playlist.m3u8"
+    },
+    {
+      "name": "TLC T-K",
+      "url": "http://31.220.40.123/LiveEdgeTesting/TLCLASD/playlist.m3u8"
+    },
+    {
+      "name": "WOBI T-K",
+      "url": "http://201.161.59.4/wobi.isml/manifest(format=m3u8-aapl).m3u8"
+    },
+    {
+      "name": "DISCOVERY WORLD T-K",
+      "url": "http://31.220.40.108/LiveEdgeTesting/DiscoveryWorldLA/playlist.m3u8"
+    },
+    {
+      "name": "FOX HD T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/FOXHDLA/playlist.m3u8"
+    },
+    {
+      "name": "Universal T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/UniversalLASD/playlist.m3u8"
+    },
+    {
+      "name": "Sony T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/SonyLA/playlist.m3u8"
+    },
+    {
+      "name": "TNT T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/TNTAmericaLatinaHD/playlist.m3u8"
+    },
+    {
+      "name": "Warner T-K",
+      "url": "http://31.220.40.105/LiveEdgeTesting/WarnerLA/playlist.m3u8"
+    },
+    {
+      "name": "AXN T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/AXNLA/playlist.m3u8"
+    },
+    {
+      "name": "E! T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/EentertaimentSD/playlist.m3u8"
+    },
+    {
+      "name": "FX T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/FXLASD/playlist.m3u8"
+    },
+    {
+      "name": "DISCOVERY H&H T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/DiscoveryHomeHealthLAHD/playlist.m3u8"
+    },
+    {
+      "name": "UNICABLE T-K",
+      "url": "http://31.220.40.105/LiveEdgeTesting/UnicableLA/playlist.m3u8"
+    },
+    {
+      "name": "TLNOVELAS T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/TlnovelasLA/playlist.m3u8"
+    },
+    {
+      "name": "DISTRITO COMEDIA T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/DistritoComediaLA/playlist.m3u8"
+    },
+    {
+      "name": "COMEDY CENTRAL T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/ComedyCentralLA/playlist.m3u8"
+    },
+    {
+      "name": "DISCOVERY ID T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/InvDiscoverySD/playlist.m3u8"
+    },
+    {
+      "name": "ISAT T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/ISATLA/playlist.m3u8"
+    },
+    {
+      "name": "AMC T-K",
+      "url": "http://31.220.40.115/LiveEdgeTesting/AMCLASD/playlist.m3u8"
+    },
+    {
+      "name": "SYFY T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/SyFyLASD/playlist.m3u8"
+    },
+    {
+      "name": "MUNDO FOX T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/_definst_/MundoFoxSD/playlist.m3u8"
+    },
+    {
+      "name": "FOX LIFE T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/FoxLifeSD/playlist.m3u8"
+    },
+    {
+      "name": "TNT SERIES T-K",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/infinitoSD/chunklist_w1777499773_b1000000.m3u8"
+    },
+    {
+      "name": "GLITZ T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/GlitzLA/playlist.m3u8"
+    },
+    {
+      "name": "TRU TV T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/TruTVSD/playlist.m3u8"
+    },
+    {
+      "name": "TBS T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/TBSLASD/playlist.m3u8"
+    },
+    {
+      "name": "DYSNEY (NORTE) T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/DisneyChannelNorteHD/playlist.m3u8"
+    },
+    {
+      "name": "Disney Channel (SUR) T-K",
+      "url": "http://live.mvdigital.net:1935/live11/livestream1.sdp/playlist.m3u8"
+    },
+    {
+      "name": "CARTOON NETWORK T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/CartoonNetworkLASD/playlist.m3u8"
+    },
+    {
+      "name": "NICK (SUR) T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/NickelodeonLA/playlist.m3u8"
+    },
+    {
+      "name": "DISCOVERY KIDS T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/DiscoveryKidsSD/playlist.m3u8"
+    },
+    {
+      "name": "BOOMERANG T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/BoomerangLA/playlist.m3u8"
+    },
+    {
+      "name": "DISNEY JR T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/DisneyJrLASD/playlist.m3u8"
+    },
+    {
+      "name": "BABY TV T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/BabyTVLASD/playlist.m3u8"
+    },
+    {
+      "name": "NICK JR T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/NickJrLASD/playlist.m3u8"
+    },
+    {
+      "name": "CBEEBIES T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/CbeebiesLA/playlist.m3u8"
+    },
+    {
+      "name": "TOONCAST T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/TooncastSD/playlist.m3u8"
+    },
+    {
+      "name": "BOXNATION T-K",
+      "url": "http://31.220.40.114:80/LiveEdgeTesting/boxnation.stream/playlist.m3u8"
+    },
+    {
+      "name": "STUDIO UNIVERSAL T-K",
+      "url": "http://31.220.41.111:80/LiveEdgeTesting/StudioUniversalSD/chunklist_w355779465_b1000000.m3u8"
+    },
+    {
+      "name": "GOLDEN HD T-K",
+      "url": "http://31.220.40.117:80/LiveEdgeTesting/GoldenHD/playlist.m3u8"
+    },
+    {
+      "name": "GOLDEN MULTIPLEX T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/GoldenMPLXLA/playlist.m3u8"
+    },
+    {
+      "name": "THE FILM ZONE T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/FilmZoneLASD/playlist.m3u8"
+    },
+    {
+      "name": "GOLDEN EDGE T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/GoldenEdgeLA/playlist.m3u8"
+    },
+    {
+      "name": "TCM T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/TCMSD/playlist.m3u8"
+    },
+    {
+      "name": "CINEDINAMITA",
+      "url": "http://31.220.40.105/LiveEdgeTesting/CineDinamitaLA/playlist.m3u8"
+    },
+    {
+      "name": "CINELATINO T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/CineLatinoSD/playlist.m3u8"
+    },
+    {
+      "name": "SPACE T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/SpaceLA/playlist.m3u8"
+    },
+    {
+      "name": "CINECANAL T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/CineCanalLA/playlist.m3u8"
+    },
+    {
+      "name": "CINEMAX T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/CinemaxLASD/playlist.m3u8"
+    },
+    {
+      "name": "DHE T-K",
+      "url": "http://201.161.59.7/dhe.isml/QualityLevels(1928000)/manifest(format=m3u8-aapl).m3u8"
+    },
+    {
+      "name": "PARAMOUNT CHANNEL T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/ParamountChannelLatinAmericaHD/playlist.m3u8"
+    },
+    {
+      "name": "SUNDANCE CHANNEL T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/SundanceLA/playlist.m3u8"
+    },
+    {
+      "name": "HBO T-K",
+      "url": "http://31.220.40.117/LiveEdgeTesting/HBOLASD/playlist.m3u8"
+    },
+    {
+      "name": "HBO PLUS OESTE T-K",
+      "url": "http://31.220.40.100/LiveEdgeTesting/HBOPus2LASD/playlist.m3u8"
+    },
+    {
+      "name": "HBO PLUS ESTE T-K",
+      "url": "http://31.220.40.108/LiveEdgeTesting/HBOPlusLASD/playlist.m3u8"
+    },
+    {
+      "name": "HBO SIGNATURE T-K",
+      "url": "http://31.220.40.115/LiveEdgeTesting/HBOSignatureLASD/playlist.m3u8"
+    },
+    {
+      "name": "HB2 T-K",
+      "url": "http://31.220.41.107/LiveEdgeTesting/HBO2SD/playlist.m3u8"
+    },
+    {
+      "name": "HBO FAMILY T-K",
+      "url": "http://31.220.40.108/LiveEdgeTesting/HBOFamilyLASD/playlist.m3u8"
+    },
+    {
+      "name": "MAX UP T-K",
+      "url": "http://31.220.40.118/LiveEdgeTesting/MaxUPSD/playlist.m3u8"
+    },
+    {
+      "name": "MAX T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/MAXLASD/playlist.m3u8"
+    },
+    {
+      "name": "MAX PRIME ESTE T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/MaxPrimeLASD/playlist.m3u8"
+    },
+    {
+      "name": "MAX PRIME OESTE T-K",
+      "url": "http://31.220.40.108/LiveEdgeTesting/MaxPrime2LASD/playlist.m3u8"
+    },
+    {
+      "name": "FOX 1 ESTE T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/FOX1OesteLASD/playlist.m3u8"
+    },
+    {
+      "name": "FOX 1 OESTE T-K",
+      "url": "http://31.220.40.117/LiveEdgeTesting/FOX1OesteLASD/playlist.m3u8"
+    },
+    {
+      "name": "FOX ACTION T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/FOXACTIONLASD/playlist.m3u8"
+    },
+    {
+      "name": "FOX ACTION OESTE T-K",
+      "url": "http://31.220.41.103/LiveEdgeTesting/FOXActionOesteLASD/playlist.m3u8"
+    },
+    {
+      "name": "FOX MOVIES T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/FOXMoviesLASD/playlist.m3u8"
+    },
+    {
+      "name": "FOX FAMILY T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/FOXFamilyLASD/playlist.m3u8"
+    },
+    {
+      "name": "FOX CLASSICS T-K",
+      "url": "http://31.220.41.102/LiveEdgeTesting/FOXClassicsLASD/playlist.m3u8"
+    },
+    {
+      "name": "FOX CINEMA T-K",
+      "url": "http://31.220.40.108/LiveEdgeTesting/FoxCinemaSD/playlist.m3u8"
+    },
+    {
+      "name": "FOX COMEDY T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/_definst_/FOXComedyLASD/playlist.m3u8"
+    },
+    {
+      "name": "GOLDEN PREMIER 1 T-K",
+      "url": "http://31.220.40.108/LiveEdgeTesting/GoldenPremier1LA/playlist.m3u8"
+    },
+    {
+      "name": "GOLDEN PREMIER 2 T-K",
+      "url": "http://31.220.41.103/LiveEdgeTesting/GoldenPremiere2LA/playlist.m3u8"
+    },
+    {
+      "name": "MTV T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/MTVHitsLA/playlist.m3u8"
+    },
+    {
+      "name": "MTV HITS T-K",
+      "url": "http://31.220.40.118/LiveEdgeTesting/MTVHitsLA/playlist.m3u8"
+    },
+    {
+      "name": "VH1 T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/VH1LatinoSD/playlist.m3u8"
+    },
+    {
+      "name": "VH1 CLASSICS EUROPA T-K",
+      "url": "http://31.220.41.102/LiveEdge/VH1ClassicLASD/chunklist_w1093453460_b1000000.m3u8"
+    },
+    {
+      "name": "CONCERT CHANNEL T-K",
+      "url": "http://31.220.41.111/LiveEdge/ConcertChannelSD/chunklist_w63956239_b1000000.m3u8"
+    },
+    {
+      "name": "TELEHIT T-K",
+      "url": "http://201.161.59.7/telehit.isml/QualityLevels(1992000)/manifest(format=m3u8-aapl).m3u8"
+    },
+    {
+      "name": "BANDAMAX T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/BandamaxLA/playlist.m3u8"
+    },
+    {
+      "name": "VEVO MUSIC CH1",
+      "url": "http://vevoplaylist-live.hls.adaptive.level3.net/vevo/ch1/05/prog_index.m3u8"
+    },
+    {
+      "name": "VEVO MUSIC CH2",
+      "url": "http://vevoplaylist-live.hls.adaptive.level3.net/vevo/ch2/05/prog_index.m3u8"
+    },
+    {
+      "name": "VEVO MUSIC CH3",
+      "url": "http://vevoplaylist-live.hls.adaptive.level3.net/vevo/ch3/05/prog_index.m3u8"
+    },
+    {
+      "name": "REGIONAL MUSIC MEXICO T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/RegionalMusicLA/playlist.m3u8"
+    },
+    {
+      "name": "HTV T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/_definst_/HTVSD/playlist.m3u8"
+    },
+    {
+      "name": "K MUSIC T-K",
+      "url": "http://31.220.41.111/LiveEdgeTesting/KMusicLA/playlist.m3u8"
+    },
+    {
+      "name": "BuddyChewChew combine remote playlists",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/combine-remote-playlists/refs/heads/main/combined_playlist.m3u"
+    },
+    {
+      "name": "Blorp-blorp DaddyLive Dump",
+      "url": "https://raw.githubusercontent.com/Blorp-blorp/DaddyLive/refs/heads/main/Dump"
+    },
+    {
+      "name": "bagol-adrn IPTV-m3u ddy daily",
+      "url": "https://raw.githubusercontent.com/bagol-adrn/IPTV-m3u_ddy/refs/heads/main/daily.m3u8"
+    },
+    {
+      "name": "bagol-adrn all_channels links",
+      "url": "https://raw.githubusercontent.com/bagol-adrn/IPTV-m3u_ddy/refs/heads/main/all_channels/links.m3u8"
+    },
+    {
+      "name": "bagol-adrn all_channels playlist",
+      "url": "https://raw.githubusercontent.com/bagol-adrn/IPTV-m3u_ddy/refs/heads/main/all_channels/playlist.m3u8"
+    },
+    {
+      "name": "yellowfm daddylive-m3u",
+      "url": "https://raw.githubusercontent.com/yellowfm/daddylive-m3u/refs/heads/main/playlist.m3u8"
+    },
+    {
+      "name": "Harukalala IPTV",
+      "url": "https://raw.githubusercontent.com/Harukalala/IPTV/refs/heads/master/IPTV.m3u"
+    },
+    {
+      "name": "bugsfreeweb LiveTVCollector USA LiveTV",
+      "url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/refs/heads/main/LiveTV/USA/LiveTV.m3u"
+    },
+    {
+      "name": "bugsfreeweb LiveTVCollector USA LiveTV (no ext)",
+      "url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/refs/heads/main/LiveTV/USA/LiveTV"
+    },
+    {
+      "name": "abusaeeidx IPTV-Scraper-Zilla Moveonjoy",
+      "url": "https://raw.githubusercontent.com/abusaeeidx/IPTV-Scraper-Zilla/refs/heads/main/Moveonjoy.m3u"
+    },
+    {
+      "name": "abusaeeidx IPTV-Scraper-Zilla SOFAST",
+      "url": "https://raw.githubusercontent.com/abusaeeidx/IPTV-Scraper-Zilla/refs/heads/main/SOFAST.m3u"
+    },
+    {
+      "name": "abusaeeidx IPTV-Scraper-Zilla SamsungTVPlus-All",
+      "url": "https://raw.githubusercontent.com/abusaeeidx/IPTV-Scraper-Zilla/refs/heads/main/SamsungTVPlus-All.m3u"
+    },
+    {
+      "name": "abusaeeidx IPTV-Scraper-Zilla UDPTV",
+      "url": "https://raw.githubusercontent.com/abusaeeidx/IPTV-Scraper-Zilla/refs/heads/main/UDPTV.m3u"
+    },
+    {
+      "name": "shareext-reborn Shareext-UpdateFilesSports",
+      "url": "https://raw.githubusercontent.com/shareext-reborn/Shareext-UpdateFilesSports.m3u/refs/heads/main/Shareext%40playlist"
+    },
+    {
+      "name": "arnob8noyon-spec sports-playlist",
+      "url": "https://raw.githubusercontent.com/arnob8noyon-spec/sports-playlist/refs/heads/main/sports.m3u"
+    },
+    {
+      "name": "arnob8noyon-spec my-sports-playlist",
+      "url": "https://raw.githubusercontent.com/arnob8noyon-spec/my-sports-playlist/refs/heads/main/sports.m3u"
+    },
+    {
+      "name": "Matheesan2113 tsn-iptv-playlist",
+      "url": "https://raw.githubusercontent.com/Matheesan2113/tsn-iptv-playlist/refs/heads/main/tsn-playlist.m3u"
+    },
+    {
+      "name": "taukir007 TV-Playlists",
+      "url": "https://raw.githubusercontent.com/taukir007/TV-Playlists/refs/heads/main/TV.m3u8"
+    },
+    {
+      "name": "gtvservices5 IPTV-LIVE PrimeVision",
+      "url": "https://raw.githubusercontent.com/gtvservices5/IPTV-LIVE/refs/heads/main/IPTV/PrimeVision.m3u"
+    },
+    {
+      "name": "EmpireKAQ iptv TV Selection",
+      "url": "https://raw.githubusercontent.com/EmpireKAQ/iptv/refs/heads/main/private/tvchannels/TV%20Selection.m3u"
+    },
+    {
+      "name": "EmpireKAQ iptv inactive",
+      "url": "https://raw.githubusercontent.com/EmpireKAQ/iptv/refs/heads/main/private/tvchannels/inactive.m3u"
+    },
+    {
+      "name": "manikiptv freecatv",
+      "url": "https://raw.githubusercontent.com/manikiptv/freecatv.github.io/refs/heads/main/freecatv.m3u8"
+    },
+    {
+      "name": "smanghnani freechannels m3u8",
+      "url": "https://raw.githubusercontent.com/smanghnani/freechannels/refs/heads/master/m3u8.m3u"
+    },
+    {
+      "name": "smanghnani freechannels mpegts",
+      "url": "https://raw.githubusercontent.com/smanghnani/freechannels/refs/heads/master/mpegts.m3u"
+    },
+    {
+      "name": "konanda-sg CricHd-playlists-Auto-Update-permanent_1",
+      "url": "https://raw.githubusercontent.com/konanda-sg/CricHd-playlists-Auto-Update-permanent_1/refs/heads/main/ALL.m3u"
+    },
+    {
+      "name": "humboldtjs livetvstreams",
+      "url": "https://raw.githubusercontent.com/humboldtjs/livetvstreams/refs/heads/master/livetvstreams.m3u"
+    },
+    {
+      "name": "denxvofficial iptv-top",
+      "url": "https://github.com/denxvofficial/IPTV/blob/main/iptv-top.m3u"
+    },
+    {
+      "name": "Vinit1510 Livetv",
+      "url": "https://raw.githubusercontent.com/Vinit1510/Livetv.m3u8/refs/heads/main/Index.html"
+    },
+    {
+      "name": "96Faroug tv-channels Channels.json",
+      "url": "https://raw.githubusercontent.com/96Faroug/tv-channels/refs/heads/main/Channels.json"
+    },
+    {
+      "name": "gitkiller444 live-tv-data live_channels.json",
+      "url": "https://raw.githubusercontent.com/gitkiller444/live-tv-data/refs/heads/main/live_channels.json"
+    },
+    {
+      "name": "maciekster mackiptv-feeds IPT_LIVE-TV",
+      "url": "https://raw.githubusercontent.com/maciekster/mackiptv-feeds/refs/heads/main/IPT_LIVE-TV.m3u"
+    },
+    {
+      "name": "maciekster mackiptv-feeds clean",
+      "url": "https://raw.githubusercontent.com/maciekster/mackiptv-feeds/refs/heads/main/clean.m3u"
+    },
+    {
+      "name": "maciekster mackiptv-feeds live.json",
+      "url": "https://raw.githubusercontent.com/maciekster/mackiptv-feeds/refs/heads/main/live.json"
+    },
+    {
+      "name": "Aleesya1 free_channels",
+      "url": "https://raw.githubusercontent.com/Aleesya1/free_channels/refs/heads/main/channels.m3u"
+    },
+    {
+      "name": "donfanning IPTV_Plex list_iptv_plex",
+      "url": "https://raw.githubusercontent.com/donfanning/IPTV_Plex/refs/heads/master/list_iptv_plex"
+    },
+    {
+      "name": "25011966V iptv Teste",
+      "url": "https://raw.githubusercontent.com/25011966V/iptv/refs/heads/master/Teste"
+    },
+    {
+      "name": "arturguz1984 guz live",
+      "url": "https://raw.githubusercontent.com/arturguz1984/guz/refs/heads/master/live.m3u"
+    },
+    {
+      "name": "klown40 clown-s-tv Clown's IPTV",
+      "url": "https://raw.githubusercontent.com/klown40/clown-s-tv/refs/heads/master/Clown's%20IPTV"
+    },
+    {
+      "name": "HumbleKidd Humble-CableTV",
+      "url": "https://raw.githubusercontent.com/HumbleKidd/Humble-CableTV/refs/heads/main/index.html"
+    },
+    {
+      "name": "BOSTONMIKE101876 USA Channels",
+      "url": "https://raw.githubusercontent.com/BOSTONMIKE101876/Live-TV-Stream-Links/refs/heads/master/USA%20Channels.m3u"
+    },
+    {
+      "name": "BOSTONMIKE101876 Canada Channels",
+      "url": "https://raw.githubusercontent.com/BOSTONMIKE101876/Live-TV-Stream-Links/refs/heads/master/Canada%20Channels.m3u"
+    },
+    {
+      "name": "iptvstreamingtv Is-IPTV-Legal-usa-canada",
+      "url": "https://raw.githubusercontent.com/iptvstreamingtv/Is-IPTV-Legal-usa-canada/refs/heads/main/index.html"
+    },
+    {
+      "name": "pbebeto betao lista3",
+      "url": "https://raw.githubusercontent.com/pbebeto/betao.m3u/refs/heads/main/lista3.m3u"
+    },
+    {
+      "name": "Cookies Web Play",
+      "url": "https://8-rouge-gamma.vercel.app/playlist?url=https%3A%2F%2Fbit.ly%2Fddy-m3u2&data=MT1odHRwczovL2Nvb2tpZXdlYnBsYXkueHl6L3wyPWh0dHBzOi8vY29va2lld2VicGxheS54eXov&epgMerging=true"
+    }
+  ]
+}
